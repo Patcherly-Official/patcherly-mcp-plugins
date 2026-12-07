@@ -16,7 +16,7 @@ Use dedicated export tools (not list+get loops) when the user wants CSV parity w
 | `export_errors` | `mcp:errors:export` | Optional `status` filter; same columns as Errors page |
 | `export_metrics` | `mcp:metrics:export` | KPI snapshot CSV; optional `preset` |
 | `export_usage` | `mcp:usage:export` | Billing-period usage CSV |
-| `export_audit` | `mcp:audit:export` | Tenant audit trail CSV |
+| `export_audit` | `mcp:audit:export` | Tenant audit trail CSV; dashboard Audit filters (`preset` default past 30 days, `start_date` / `end_date`, site, event types, categories); max 1000 rows per call, repeat with `cursor` = `next_cursor` until it is null |
 
 1. Confirm the user's workspace policy includes the **Export** cap for that domain (Profile → MCP).
 2. Call the export tool; result includes `content` (CSV text), `row_count`, and `format: csv`. Field separator follows the signed-in user's Profile CSV delimiter (semicolon by default, or comma) — do not assume comma when parsing `content`.
