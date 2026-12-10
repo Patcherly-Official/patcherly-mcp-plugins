@@ -1,7 +1,7 @@
-# Patcherly for Claude
+# Patcherly
 
-Official Claude plugin for Patcherly. Triage errors and export workspace data through Patcherly’s hosted MCP and the bundled skills.
+Error triage and workspace export skills for Patcherly MCP.
 
 ## License
 
-Apache License, Version 2.0 — see LICENSE. Patcherly is a registered trademark, property of Shambix.
+Apache License, Version 2.0. See LICENSE. Patcherly is a registered trademark, property of Shambix.
