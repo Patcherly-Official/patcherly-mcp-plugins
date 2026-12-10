@@ -1,8 +1,6 @@
 # Patcherly for Claude
 
-Official Claude plugin for Patcherly: connect hosted MCP and use triage and export skills with your Patcherly account.
-
-Complete OAuth when prompted, then approve the workspace in the Patcherly dashboard.
+Official Claude plugin for Patcherly. Triage errors and export workspace data through Patcherly’s hosted MCP and the bundled skills.
 
 ## License
 

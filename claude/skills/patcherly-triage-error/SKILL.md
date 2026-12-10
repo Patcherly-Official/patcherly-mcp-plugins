@@ -6,7 +6,7 @@ license: Apache-2.0
 
 # Triage error (Patcherly MCP)
 
-**Safety:** never paste OAuth tokens or connector keys into chat; confirm before any `confirm=true` destructive tool; prefer read tools before writes; workspace is frozen from consent.
+**Safety:** never paste secrets or connector keys into chat; confirm before any `confirm=true` destructive tool; prefer read tools before writes; workspace is frozen from consent.
 
 **Data access:** Use Patcherly MCP tools for this session’s workspace data. Call `get_error` for analysis text and patch; call `get_audit_events` for audit. Do not invent other access paths or guess from ingest context alone when `get_error` is available.
 

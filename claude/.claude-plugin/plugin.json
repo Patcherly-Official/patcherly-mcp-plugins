@@ -1,7 +1,7 @@
 {
   "name": "patcherly",
-  "version": "1.0.22",
-  "description": "Connect Claude to Patcherly hosted MCP to triage errors and export workspace data",
+  "version": "1.0.23",
+  "description": "Patcherly hosted MCP for error triage and workspace data export",
   "author": {
     "name": "Patcherly"
   },
