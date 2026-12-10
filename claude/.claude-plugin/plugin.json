@@ -1,6 +1,6 @@
 {
   "name": "patcherly",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "description": "Connect Claude to Patcherly hosted MCP to triage errors and export workspace data",
   "author": {
     "name": "Patcherly"
@@ -11,7 +11,6 @@
   "supportUrl": "https://help.patcherly.com",
   "privacyPolicyUrl": "https://patcherly.com/legal/privacy-policy#hosted-mcp-and-ai-assistants",
   "termsOfServiceUrl": "https://patcherly.com/legal/terms-of-service#hosted-mcp",
-  "icon": "./icon.png",
   "license": "Apache-2.0",
   "keywords": [
     "mcp",
