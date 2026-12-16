@@ -1,12 +1,13 @@
 {
   "name": "patcherly",
-  "version": "1.0.24",
-  "description": "Patcherly hosted MCP for error triage and workspace data export",
+  "version": "1.0.25",
+  "description": "Triage site errors, send approved fixes to live sites or GitHub, manage sites, delete error records, control connector access, and export workspace data",
   "author": {
     "name": "Patcherly"
   },
   "homepage": "https://patcherly.com/mcp",
   "privacyPolicyUrl": "https://patcherly.com/legal/privacy-policy#hosted-mcp-and-ai-assistants",
+  "icon": "./.claude-plugin/icon.png",
   "license": "Apache-2.0",
   "keywords": [
     "mcp",

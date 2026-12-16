@@ -6,7 +6,7 @@ alwaysApply: true
 # Patcherly MCP rules
 
 - Never ask the user to paste OAuth tokens, HMAC secrets, or connector keys into chat.
-- Destructive MCP tools (`delete_target`, `delete_error`, `force_disconnect`, etc.) require `confirm=true` in tool arguments — confirm with the user before calling.
+- Destructive MCP tools (`delete_error`, `force_disconnect`) require `confirm=true` in tool arguments — confirm with the user before calling.
 - Prefer read tools (`list_errors`, `get_error`, `get_audit_events`, `get_metrics_summary`) before write tools when triaging.
 - Use Patcherly MCP tools for workspace data (errors, analysis, audit, metrics, usage). Do not invent direct database access or claim `get_error` omits the patch or explanation.
 - `get_error` returns nested `analysis` (`available`, `fix`, `explanation`, `confidence`, `patch`, and related fields) when analysis exists. If `analysis.available` is false, analysis has not run yet.
