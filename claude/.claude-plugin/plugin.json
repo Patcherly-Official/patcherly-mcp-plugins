@@ -1,6 +1,6 @@
 {
   "name": "patcherly",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "description": "Triage site errors, send approved fixes to live sites or GitHub, manage sites, delete error records, control connector access, and export workspace data",
   "author": {
     "name": "Patcherly"
